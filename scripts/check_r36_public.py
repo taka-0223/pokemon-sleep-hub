@@ -22,7 +22,7 @@ def require(ok, label):
 
 def manifest_profile(pinned: dict) -> dict:
     revision = pinned.get("revision")
-    require(revision in ("2026-10-25-r36", "2026-11-01-r37", "2026-11-16-r41", "2026-11-17-r42", "2026-12-03-r44", "unsupported manifest revision")
+    require(revision in ("2026-10-25-r36", "2026-11-01-r37", "2026-11-16-r41", "2026-11-17-r42", "2026-12-03-r44"), "unsupported manifest revision")
     # Only the already-published r36 manifest may omit these historical fields.
     legacy = {"schema_version": "1.2", "app_version": "0.20", "model_version": "r36",
               "decision_date": "2026-10-25"} if revision == "2026-10-25-r36" else {}
@@ -31,7 +31,7 @@ def manifest_profile(pinned: dict) -> dict:
         value = pinned.get(key, legacy.get(key))
         require(isinstance(value, str) and bool(value.strip()), "manifest missing " + key)
         profile[key] = value
-    if revision in ("2026-11-01-r37", "2026-11-16-r41", "2026-11-17-r42", "2026-12-03-r44":
+    if revision in ("2026-11-01-r37", "2026-11-16-r41", "2026-11-17-r42", "2026-12-03-r44"):
         for key in ("seed_model_version", "game_data_version"):
             value = pinned.get(key)
             require(isinstance(value, str) and bool(value.strip()), "manifest missing " + key)

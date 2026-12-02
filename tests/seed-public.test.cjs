@@ -82,7 +82,7 @@ test('production loads new modules before app and includes all in the new offlin
   assert.ok(html.indexOf('./'+file)<html.indexOf('./app.js'));
   assert.ok(sw.includes('"./'+file+'"'));
  }
- assert.match(sw,/pokemon-sleep-hub-v0\.24-r42/);
+ assert.match(sw,/pokemon-sleep-hub-v0\.25-r44/);
  assert.ok(html.includes('id="seedInvestmentPanel"'));
  assert.ok(html.includes('seed-ui.css?v=0.25-r44')&&sw.includes('./seed-ui.css'));
  assert.doesNotMatch(html,/<script src="\.\/current-(facts|decisions)/);

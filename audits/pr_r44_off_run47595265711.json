@@ -1,0 +1,1972 @@
+{
+  "run_id": 47595265711,
+  "revision": "2026-12-03-r44",
+  "settings": {
+    "silverSeed": "OFF",
+    "source_simulator_commit": "eff88cf01bac2e5b7c7777d9740a15a4ee980f69",
+    "baseline": "historical CURRENT prior PR"
+  },
+  "results": [
+    {
+      "id": "CAL-0001",
+      "name": "チルタリス",
+      "targetName": "チルタリス",
+      "levels": {
+        "30": {
+          "energyPR": 99.3,
+          "berryPR": 97,
+          "foodPR": 19,
+          "skillPR": 3.2,
+          "specialtyPR": 97,
+          "diagnostics": {
+            "berryEnergy": 21819.587125877308,
+            "foodNumMap": {
+              "とくせんエッグ": 5.963267022008198,
+              "ワカクサ大豆": 17.889801066024596
+            },
+            "skillActivationNum": 2.35805453044599
+          }
+        },
+        "50": {
+          "energyPR": 98.6,
+          "berryPR": 93.6,
+          "foodPR": 23,
+          "skillPR": 2.4,
+          "specialtyPR": 93.6,
+          "diagnostics": {
+            "berryEnergy": 37038.9712402252,
+            "foodNumMap": {
+              "とくせんエッグ": 6.415801337643002,
+              "ワカクサ大豆": 19.247404012929003
+            },
+            "skillActivationNum": 2.4895284101344948
+          }
+        },
+        "60": {
+          "energyPR": 98.7,
+          "berryPR": 93.6,
+          "foodPR": 26,
+          "skillPR": 2.7,
+          "specialtyPR": 93.6,
+          "diagnostics": {
+            "berryEnergy": 48703.38690843339,
+            "foodNumMap": {
+              "とくせんエッグ": 4.253888292150034,
+              "ワカクサ大豆": 30.890774063836584
+            },
+            "skillActivationNum": 2.513729655635547
+          }
+        },
+        "70": {
+          "energyPR": 96.8,
+          "berryPR": 89.1,
+          "foodPR": 30,
+          "skillPR": 3.6,
+          "specialtyPR": 89.1,
+          "diagnostics": {
+            "berryEnergy": 62659.16693229373,
+            "foodNumMap": {
+              "とくせんエッグ": 4.627565959778111,
+              "ワカクサ大豆": 33.62830503825174
+            },
+            "skillActivationNum": 2.6493150697347883
+          }
+        },
+        "80": {
+          "energyPR": 94.2,
+          "berryPR": 85.7,
+          "foodPR": 22,
+          "skillPR": 12.7,
+          "specialtyPR": 85.7,
+          "diagnostics": {
+            "berryEnergy": 82274.92993351031,
+            "foodNumMap": {
+              "とくせんエッグ": 4.706201408415732,
+              "ワカクサ大豆": 34.20462851658393
+            },
+            "skillActivationNum": 3.0595123169930716
+          }
+        }
+      }
+    },
+    {
+      "id": "CAL-0002",
+      "name": "プクリン",
+      "targetName": "プクリン",
+      "levels": {
+        "30": {
+          "energyPR": 96.7,
+          "berryPR": 88.3,
+          "foodPR": 65.3,
+          "skillPR": 99.7,
+          "specialtyPR": 99.7,
+          "diagnostics": {
+            "berryEnergy": 6836.591814895794,
+            "foodNumMap": {
+              "あまいミツ": 19.78314287720443
+            },
+            "skillActivationNum": 5.122426547974719
+          }
+        },
+        "50": {
+          "energyPR": 90.9,
+          "berryPR": 82.1,
+          "foodPR": 52.4,
+          "skillPR": 99.1,
+          "specialtyPR": 99.1,
+          "diagnostics": {
+            "berryEnergy": 11387.924049839574,
+            "foodNumMap": {
+              "あまいミツ": 20.85981304513092
+            },
+            "skillActivationNum": 5.3313498342281225
+          }
+        },
+        "60": {
+          "energyPR": 90.3,
+          "berryPR": 82.1,
+          "foodPR": 52,
+          "skillPR": 99.1,
+          "specialtyPR": 99.1,
+          "diagnostics": {
+            "berryEnergy": 14954.338341388597,
+            "foodNumMap": {
+              "あまいミツ": 13.993755673417816,
+              "リラックスカカオ": 9.072784983109727
+            },
+            "skillActivationNum": 5.440981801631815
+          }
+        },
+        "70": {
+          "energyPR": 86.2,
+          "berryPR": 76.1,
+          "foodPR": 43,
+          "skillPR": 99.4,
+          "specialtyPR": 99.4,
+          "diagnostics": {
+            "berryEnergy": 19886.873347239307,
+            "foodNumMap": {
+              "あまいミツ": 14.56139002194401,
+              "リラックスカカオ": 9.440590698218584
+            },
+            "skillActivationNum": 6.095829621581393
+          }
+        },
+        "80": {
+          "energyPR": 79,
+          "berryPR": 67.4,
+          "foodPR": 84.8,
+          "skillPR": 99.2,
+          "specialtyPR": 99.2,
+          "diagnostics": {
+            "berryEnergy": 24448.54144098885,
+            "foodNumMap": {
+              "あまいミツ": 20.739741454141118,
+              "リラックスカカオ": 13.456759177911348
+            },
+            "skillActivationNum": 6.221301198625701
+          }
+        }
+      }
+    },
+    {
+      "id": "CAL-0008",
+      "name": "マスカーニャ",
+      "targetName": "マスカーニャ",
+      "levels": {
+        "30": {
+          "energyPR": 99.2,
+          "berryPR": 18.3,
+          "foodPR": 92.9,
+          "skillPR": 78.8,
+          "specialtyPR": 92.9,
+          "diagnostics": {
+            "berryEnergy": 5833.921410487624,
+            "foodNumMap": {
+              "ほっこりポテト": 63.8904018557294
+            },
+            "skillActivationNum": 2.066361849126742
+          }
+        },
+        "50": {
+          "energyPR": 99.1,
+          "berryPR": 66.4,
+          "foodPR": 96.6,
+          "skillPR": 91.1,
+          "specialtyPR": 96.6,
+          "diagnostics": {
+            "berryEnergy": 12041.251066124929,
+            "foodNumMap": {
+              "ほっこりポテト": 75.79767782923744
+            },
+            "skillActivationNum": 2.394944259374139
+          }
+        },
+        "60": {
+          "energyPR": 99.2,
+          "berryPR": 67.4,
+          "foodPR": 96.3,
+          "skillPR": 90.3,
+          "specialtyPR": 96.3,
+          "diagnostics": {
+            "berryEnergy": 15945.16295211338,
+            "foodNumMap": {
+              "ほっこりポテト": 98.61708407899593
+            },
+            "skillActivationNum": 2.3869626250665386
+          }
+        },
+        "70": {
+          "energyPR": 97.6,
+          "berryPR": 59.4,
+          "foodPR": 93.1,
+          "skillPR": 99.2,
+          "specialtyPR": 93.1,
+          "diagnostics": {
+            "berryEnergy": 20908.70323944311,
+            "foodNumMap": {
+              "ほっこりポテト": 100.89922141252613
+            },
+            "skillActivationNum": 2.9608701603932985
+          }
+        },
+        "80": {
+          "energyPR": 96,
+          "berryPR": 51.7,
+          "foodPR": 88.7,
+          "skillPR": 98.8,
+          "specialtyPR": 88.7,
+          "diagnostics": {
+            "berryEnergy": 27449.171858730675,
+            "foodNumMap": {
+              "ほっこりポテト": 103.1504187060894
+            },
+            "skillActivationNum": 3.010286798580582
+          }
+        }
+      }
+    },
+    {
+      "id": "CAL-0018",
+      "name": "サナギラス",
+      "targetName": "バンギラス",
+      "levels": {
+        "30": {
+          "energyPR": 90,
+          "berryPR": 49,
+          "foodPR": 95,
+          "skillPR": 69.5,
+          "specialtyPR": 95,
+          "diagnostics": {
+            "berryEnergy": 5717.951095692871,
+            "foodNumMap": {
+              "あったかジンジャー": 89.89203861742111
+            },
+            "skillActivationNum": 3.5070839348259844
+          }
+        },
+        "50": {
+          "energyPR": 81.6,
+          "berryPR": 35.7,
+          "foodPR": 94,
+          "skillPR": 63.1,
+          "specialtyPR": 94,
+          "diagnostics": {
+            "berryEnergy": 9657.685893235928,
+            "foodNumMap": {
+              "あったかジンジャー": 97.1129426003613
+            },
+            "skillActivationNum": 3.658113871484284
+          }
+        },
+        "60": {
+          "energyPR": 80.9,
+          "berryPR": 39.4,
+          "foodPR": 93.4,
+          "skillPR": 62.1,
+          "specialtyPR": 93.4,
+          "diagnostics": {
+            "berryEnergy": 13000.551216019889,
+            "foodNumMap": {
+              "あったかジンジャー": 60.94539663840078,
+              "ワカクサ大豆": 68.06885653277652
+            },
+            "skillActivationNum": 3.6388790954112
+          }
+        },
+        "70": {
+          "energyPR": 62.7,
+          "berryPR": 34,
+          "foodPR": 87,
+          "skillPR": 52,
+          "specialtyPR": 87,
+          "diagnostics": {
+            "berryEnergy": 17077.704207650728,
+            "foodNumMap": {
+              "あったかジンジャー": 61.75785532122701,
+              "ワカクサ大豆": 68.9599421531585
+            },
+            "skillActivationNum": 3.6954706048383237
+          }
+        },
+        "80": {
+          "energyPR": 44.4,
+          "berryPR": 29.7,
+          "foodPR": 81.2,
+          "skillPR": 42.5,
+          "specialtyPR": 81.2,
+          "diagnostics": {
+            "berryEnergy": 22433.160740905183,
+            "foodNumMap": {
+              "あったかジンジャー": 63.34199194590754,
+              "ワカクサ大豆": 70.80292887245918
+            },
+            "skillActivationNum": 3.7529588210186766
+          }
+        }
+      }
+    },
+    {
+      "id": "CAL-0031",
+      "name": "ミズゴロウ",
+      "targetName": "ラグラージ",
+      "levels": {
+        "30": {
+          "energyPR": 68,
+          "berryPR": 86.7,
+          "foodPR": 89.1,
+          "skillPR": 61.1,
+          "specialtyPR": 86.7,
+          "diagnostics": {
+            "berryEnergy": 19495.105520459027,
+            "foodNumMap": {
+              "ワカクサコーン": 5.930541629958437,
+              "モーモーミルク": 17.79162488987531
+            },
+            "skillActivationNum": 2.40949485454784
+          }
+        },
+        "50": {
+          "energyPR": 71.5,
+          "berryPR": 79.9,
+          "foodPR": 80.2,
+          "skillPR": 91.6,
+          "specialtyPR": 79.9,
+          "diagnostics": {
+            "berryEnergy": 33424.222223566445,
+            "foodNumMap": {
+              "ワカクサコーン": 6.065598842544884,
+              "モーモーミルク": 18.196796527634653
+            },
+            "skillActivationNum": 3.011586209281084
+          }
+        },
+        "60": {
+          "energyPR": 72.2,
+          "berryPR": 80,
+          "foodPR": 80.1,
+          "skillPR": 91.5,
+          "specialtyPR": 80,
+          "diagnostics": {
+            "berryEnergy": 43853.28218904568,
+            "foodNumMap": {
+              "ワカクサコーン": 4.001394038916153,
+              "モーモーミルク": 12.00418211674846,
+              "あじわいキノコ": 12.00418211674846
+            },
+            "skillActivationNum": 3.049254797707386
+          }
+        },
+        "70": {
+          "energyPR": 61,
+          "berryPR": 73.1,
+          "foodPR": 72,
+          "skillPR": 95,
+          "specialtyPR": 73.1,
+          "diagnostics": {
+            "berryEnergy": 57507.037612335545,
+            "foodNumMap": {
+              "ワカクサコーン": 4.08299261944893,
+              "モーモーミルク": 12.248977858346791,
+              "あじわいキノコ": 12.248977858346791
+            },
+            "skillActivationNum": 3.3665533408200927
+          }
+        },
+        "80": {
+          "energyPR": 53.7,
+          "berryPR": 66.4,
+          "foodPR": 63.1,
+          "skillPR": 91.4,
+          "specialtyPR": 66.4,
+          "diagnostics": {
+            "berryEnergy": 75452.80458998146,
+            "foodNumMap": {
+              "ワカクサコーン": 4.164531513982288,
+              "モーモーミルク": 12.493594541946864,
+              "あじわいキノコ": 12.493594541946864
+            },
+            "skillActivationNum": 3.4190915241299944
+          }
+        }
+      }
+    },
+    {
+      "id": "IND-0030",
+      "name": "サンド",
+      "targetName": "サンドパン",
+      "levels": {
+        "30": {
+          "energyPR": 28,
+          "berryPR": 23,
+          "foodPR": 76,
+          "skillPR": 27,
+          "specialtyPR": 27,
+          "diagnostics": {
+            "berryEnergy": 5736.330445152233,
+            "foodNumMap": {
+              "ずっしりカボチャ": 23.42552770699635,
+              "ワカクサコーン": 34.929488286880556
+            },
+            "skillActivationNum": 3.2651456967280463
+          }
+        },
+        "50": {
+          "energyPR": 18.3,
+          "berryPR": 20,
+          "foodPR": 63,
+          "skillPR": 21.1,
+          "specialtyPR": 21.1,
+          "diagnostics": {
+            "berryEnergy": 9832.297441403245,
+            "foodNumMap": {
+              "ずっしりカボチャ": 24.167960434490382,
+              "ワカクサコーン": 36.05061628710728
+            },
+            "skillActivationNum": 3.367845858380792
+          }
+        },
+        "60": {
+          "energyPR": 17.1,
+          "berryPR": 20,
+          "foodPR": 60,
+          "skillPR": 19.8,
+          "specialtyPR": 19.8,
+          "diagnostics": {
+            "berryEnergy": 12902.708263235358,
+            "foodNumMap": {
+              "ずっしりカボチャ": 33.405576934932384,
+              "ワカクサコーン": 30.620731470782943
+            },
+            "skillActivationNum": 3.3913805160220933
+          }
+        },
+        "70": {
+          "energyPR": 14.3,
+          "berryPR": 14.4,
+          "foodPR": 61,
+          "skillPR": 22.8,
+          "specialtyPR": 22.8,
+          "diagnostics": {
+            "berryEnergy": 16772.59841888515,
+            "foodNumMap": {
+              "ずっしりカボチャ": 35.898744098736515,
+              "ワカクサコーン": 32.87146560023327
+            },
+            "skillActivationNum": 3.61413695833639
+          }
+        },
+        "80": {
+          "energyPR": 30.9,
+          "berryPR": 49.7,
+          "foodPR": 72,
+          "skillPR": 42.6,
+          "specialtyPR": 42.6,
+          "diagnostics": {
+            "berryEnergy": 25973.99874953158,
+            "foodNumMap": {
+              "ずっしりカボチャ": 41.04671710310494,
+              "ワカクサコーン": 37.58343206962274
+            },
+            "skillActivationNum": 4.118772117496775
+          }
+        }
+      }
+    },
+    {
+      "id": "IND-0032",
+      "name": "プラスル",
+      "targetName": "プラスル",
+      "levels": {
+        "30": {
+          "energyPR": 57.2,
+          "berryPR": 25,
+          "foodPR": 69,
+          "skillPR": 68.1,
+          "specialtyPR": 68.1,
+          "diagnostics": {
+            "berryEnergy": 6166.022468988638,
+            "foodNumMap": {
+              "めざましコーヒー": 8.135671847640308,
+              "ふといながねぎ": 12.213374914743383
+            },
+            "skillActivationNum": 4.508854200596927
+          }
+        },
+        "50": {
+          "energyPR": 48.3,
+          "berryPR": 18,
+          "foodPR": 69,
+          "skillPR": 65,
+          "specialtyPR": 65,
+          "diagnostics": {
+            "berryEnergy": 9924.454369674504,
+            "foodNumMap": {
+              "めざましコーヒー": 8.852776609207694,
+              "ふといながねぎ": 13.3433919647665
+            },
+            "skillActivationNum": 4.846845837387653
+          }
+        },
+        "60": {
+          "energyPR": 44.6,
+          "berryPR": 18.5,
+          "foodPR": 68,
+          "skillPR": 64.5,
+          "specialtyPR": 64.5,
+          "diagnostics": {
+            "berryEnergy": 13032.208632988953,
+            "foodNumMap": {
+              "めざましコーヒー": 7.338556944717293,
+              "ふといながねぎ": 19.554820537399532
+            },
+            "skillActivationNum": 4.884778197877097
+          }
+        },
+        "70": {
+          "energyPR": 41.6,
+          "berryPR": 39,
+          "foodPR": 68,
+          "skillPR": 67.6,
+          "specialtyPR": 67.6,
+          "diagnostics": {
+            "berryEnergy": 18492.6264321801,
+            "foodNumMap": {
+              "めざましコーヒー": 7.907604268612963,
+              "ふといながねぎ": 21.123870678655162
+            },
+            "skillActivationNum": 5.246397432198053
+          }
+        },
+        "80": {
+          "energyPR": 48.8,
+          "berryPR": 85.7,
+          "foodPR": 37.6,
+          "skillPR": 40.5,
+          "specialtyPR": 40.5,
+          "diagnostics": {
+            "berryEnergy": 49130.18211952687,
+            "foodNumMap": {
+              "めざましコーヒー": 7.366846329542009,
+              "ふといながねぎ": 19.44416412329742
+            },
+            "skillActivationNum": 4.960074824547804
+          }
+        }
+      }
+    },
+    {
+      "id": "IND-0041",
+      "name": "ヌイコグマ",
+      "targetName": "キテルグマ",
+      "levels": {
+        "30": {
+          "energyPR": 97.3,
+          "berryPR": 28.2,
+          "foodPR": 99.2,
+          "skillPR": 13.8,
+          "specialtyPR": 99.2,
+          "diagnostics": {
+            "berryEnergy": 4712.035140266778,
+            "foodNumMap": {
+              "ワカクサコーン": 22.80870103907183,
+              "マメミート": 68.42610311721549
+            },
+            "skillActivationNum": 1.260193176087752
+          }
+        },
+        "50": {
+          "energyPR": 91.1,
+          "berryPR": 26.1,
+          "foodPR": 97.8,
+          "skillPR": 51,
+          "specialtyPR": 97.8,
+          "diagnostics": {
+            "berryEnergy": 7994.460096161282,
+            "foodNumMap": {
+              "ワカクサコーン": 23.816998480981503,
+              "マメミート": 71.4509954429445
+            },
+            "skillActivationNum": 1.4572098499508224
+          }
+        },
+        "60": {
+          "energyPR": 90.5,
+          "berryPR": 30.1,
+          "foodPR": 97.5,
+          "skillPR": 46.9,
+          "specialtyPR": 97.5,
+          "diagnostics": {
+            "berryEnergy": 10703.728316410547,
+            "foodNumMap": {
+              "ワカクサコーン": 14.838830324707725,
+              "マメミート": 122.43195670612019
+            },
+            "skillActivationNum": 1.428680330027218
+          }
+        },
+        "70": {
+          "energyPR": 82.5,
+          "berryPR": 23.8,
+          "foodPR": 96.7,
+          "skillPR": 46.3,
+          "specialtyPR": 96.7,
+          "diagnostics": {
+            "berryEnergy": 13875.877224770084,
+            "foodNumMap": {
+              "ワカクサコーン": 15.716359777102964,
+              "マメミート": 129.533288702354
+            },
+            "skillActivationNum": 1.487441475645153
+          }
+        },
+        "80": {
+          "energyPR": 65.4,
+          "berryPR": 20.9,
+          "foodPR": 93,
+          "skillPR": 55.3,
+          "specialtyPR": 93,
+          "diagnostics": {
+            "berryEnergy": 18224.435248271264,
+            "foodNumMap": {
+              "ワカクサコーン": 15.950001040945008,
+              "マメミート": 131.32233612496458
+            },
+            "skillActivationNum": 1.5979655741813759
+          }
+        }
+      }
+    },
+    {
+      "id": "IND-0043",
+      "name": "マダツボミ",
+      "targetName": "ウツボット",
+      "levels": {
+        "30": {
+          "energyPR": 51,
+          "berryPR": 4,
+          "foodPR": 72,
+          "skillPR": 20,
+          "specialtyPR": 72,
+          "diagnostics": {
+            "berryEnergy": 4725.074689362947,
+            "foodNumMap": {
+              "あんみんトマト": 17.583740347589877,
+              "ほっこりポテト": 35.167480695179755
+            },
+            "skillActivationNum": 2.377867368976614
+          }
+        },
+        "50": {
+          "energyPR": 37.1,
+          "berryPR": 4,
+          "foodPR": 63,
+          "skillPR": 15,
+          "specialtyPR": 63,
+          "diagnostics": {
+            "berryEnergy": 8084.831945335512,
+            "foodNumMap": {
+              "あんみんトマト": 18.36785987827296,
+              "ほっこりポテト": 36.73571975654592
+            },
+            "skillActivationNum": 2.461917303048928
+          }
+        },
+        "60": {
+          "energyPR": 42.6,
+          "berryPR": 3.7,
+          "foodPR": 66,
+          "skillPR": 16.6,
+          "specialtyPR": 66,
+          "diagnostics": {
+            "berryEnergy": 10647.801172877489,
+            "foodNumMap": {
+              "あんみんトマト": 54.81700941862047,
+              "ほっこりポテト": 23.94426983312893
+            },
+            "skillActivationNum": 2.489591355122786
+          }
+        },
+        "70": {
+          "energyPR": 82.7,
+          "berryPR": 10.7,
+          "foodPR": 62.5,
+          "skillPR": 19.7,
+          "specialtyPR": 62.5,
+          "diagnostics": {
+            "berryEnergy": 14864.169910679779,
+            "foodNumMap": {
+              "あんみんトマト": 57.85050472823382,
+              "ほっこりポテト": 25.237993060231585
+            },
+            "skillActivationNum": 2.6190333511682073
+          }
+        },
+        "80": {
+          "energyPR": 84.4,
+          "berryPR": 4.7,
+          "foodPR": 78.4,
+          "skillPR": 12.5,
+          "specialtyPR": 78.4,
+          "diagnostics": {
+            "berryEnergy": 18447.209923933693,
+            "foodNumMap": {
+              "あんみんトマト": 68.88214740042169,
+              "ほっこりポテト": 30.059954318479576
+            },
+            "skillActivationNum": 2.634960055074189
+          }
+        }
+      }
+    },
+    {
+      "id": "IND-0044",
+      "name": "デルビル",
+      "targetName": "ヘルガー",
+      "levels": {
+        "30": {
+          "energyPR": 78.9,
+          "berryPR": 94,
+          "foodPR": 15,
+          "skillPR": 86.1,
+          "specialtyPR": 94,
+          "diagnostics": {
+            "berryEnergy": 19529.4882837092,
+            "foodNumMap": {
+              "げきからハーブ": 4.698310726009591,
+              "あったかジンジャー": 14.094932178028774
+            },
+            "skillActivationNum": 2.601154123061031
+          }
+        },
+        "50": {
+          "energyPR": 84.6,
+          "berryPR": 95.1,
+          "foodPR": 21,
+          "skillPR": 86,
+          "specialtyPR": 95.1,
+          "diagnostics": {
+            "berryEnergy": 36285.59660109416,
+            "foodNumMap": {
+              "げきからハーブ": 5.16618766152117,
+              "あったかジンジャー": 15.49856298456351
+            },
+            "skillActivationNum": 2.8302605535954837
+          }
+        },
+        "60": {
+          "energyPR": 84.7,
+          "berryPR": 95.1,
+          "foodPR": 21,
+          "skillPR": 86.1,
+          "specialtyPR": 95.1,
+          "diagnostics": {
+            "berryEnergy": 47579.60062273652,
+            "foodNumMap": {
+              "げきからハーブ": 3.4132029165947424,
+              "あったかジンジャー": 10.239608749784228,
+              "ふといながねぎ": 10.239608749784228
+            },
+            "skillActivationNum": 2.8695508662635376
+          }
+        },
+        "70": {
+          "energyPR": 98.5,
+          "berryPR": 95.9,
+          "foodPR": 22,
+          "skillPR": 85.1,
+          "specialtyPR": 95.9,
+          "diagnostics": {
+            "berryEnergy": 66282.78257338236,
+            "foodNumMap": {
+              "げきからハーブ": 3.6476623801196193,
+              "あったかジンジャー": 10.942987140358857,
+              "ふといながねぎ": 10.942987140358857
+            },
+            "skillActivationNum": 3.038727740162723
+          }
+        },
+        "80": {
+          "energyPR": 96.9,
+          "berryPR": 91.2,
+          "foodPR": 48,
+          "skillPR": 78.1,
+          "specialtyPR": 91.2,
+          "diagnostics": {
+            "berryEnergy": 83764.8501620313,
+            "foodNumMap": {
+              "げきからハーブ": 4.490809947583489,
+              "あったかジンジャー": 13.472429842750465,
+              "ふといながねぎ": 13.472429842750465
+            },
+            "skillActivationNum": 3.091546057265787
+          }
+        }
+      }
+    },
+    {
+      "id": "IND-0045",
+      "name": "マダツボミ",
+      "targetName": "ウツボット",
+      "levels": {
+        "30": {
+          "energyPR": 56,
+          "berryPR": 24,
+          "foodPR": 70,
+          "skillPR": 68.2,
+          "specialtyPR": 70,
+          "diagnostics": {
+            "berryEnergy": 5247.731783626789,
+            "foodNumMap": {
+              "あんみんトマト": 61.87813099587473
+            },
+            "skillActivationNum": 2.7516873246018108
+          }
+        },
+        "50": {
+          "energyPR": 40.9,
+          "berryPR": 19,
+          "foodPR": 66,
+          "skillPR": 62.2,
+          "specialtyPR": 66,
+          "diagnostics": {
+            "berryEnergy": 8871.36741380588,
+            "foodNumMap": {
+              "あんみんトマト": 66.38982397883257
+            },
+            "skillActivationNum": 2.8873396805057823
+          }
+        },
+        "60": {
+          "energyPR": 38,
+          "berryPR": 19,
+          "foodPR": 64,
+          "skillPR": 61.7,
+          "specialtyPR": 64,
+          "diagnostics": {
+            "berryEnergy": 11778.510389055315,
+            "foodNumMap": {
+              "あんみんトマト": 42.6760449671396,
+              "ほっこりポテト": 35.766095731725365
+            },
+            "skillActivationNum": 2.89140152551228
+          }
+        },
+        "70": {
+          "energyPR": 34.5,
+          "berryPR": 37.9,
+          "foodPR": 65.6,
+          "skillPR": 65.2,
+          "specialtyPR": 65.6,
+          "diagnostics": {
+            "berryEnergy": 16823.931105932796,
+            "foodNumMap": {
+              "あんみんトマト": 46.1855973048563,
+              "ほっこりポテト": 38.661739583272855
+            },
+            "skillActivationNum": 3.0904117413703016
+          }
+        },
+        "80": {
+          "energyPR": 48.7,
+          "berryPR": 62.6,
+          "foodPR": 77,
+          "skillPR": 80.9,
+          "specialtyPR": 77,
+          "diagnostics": {
+            "berryEnergy": 26647.087309819588,
+            "foodNumMap": {
+              "あんみんトマト": 53.33444563241924,
+              "ほっこりポテト": 44.68230076789059
+            },
+            "skillActivationNum": 3.5237115506361922
+          }
+        }
+      }
+    },
+    {
+      "id": "IND-0046",
+      "name": "ピチュー",
+      "targetName": "ライチュウ",
+      "levels": {
+        "30": {
+          "energyPR": 90.3,
+          "berryPR": 49,
+          "foodPR": 40,
+          "skillPR": 80.4,
+          "specialtyPR": 49,
+          "diagnostics": {
+            "berryEnergy": 16583.594667822836,
+            "foodNumMap": {
+              "とくせんリンゴ": 8.693707272069824,
+              "あったかジンジャー": 17.38741454413965
+            },
+            "skillActivationNum": 2.9490672402967237
+          }
+        },
+        "50": {
+          "energyPR": 78,
+          "berryPR": 39.5,
+          "foodPR": 45,
+          "skillPR": 77.4,
+          "specialtyPR": 39.5,
+          "diagnostics": {
+            "berryEnergy": 26495.600418847636,
+            "foodNumMap": {
+              "とくせんリンゴ": 9.623872703377277,
+              "あったかジンジャー": 19.247745406754554
+            },
+            "skillActivationNum": 3.1317962272742803
+          }
+        },
+        "60": {
+          "energyPR": 77.5,
+          "berryPR": 39.2,
+          "foodPR": 45,
+          "skillPR": 77.4,
+          "specialtyPR": 39.2,
+          "diagnostics": {
+            "berryEnergy": 34945.89516176086,
+            "foodNumMap": {
+              "とくせんリンゴ": 31.864863655091128,
+              "あったかジンジャー": 12.538705963022146
+            },
+            "skillActivationNum": 3.1486356533821773
+          }
+        },
+        "70": {
+          "energyPR": 76.8,
+          "berryPR": 53.2,
+          "foodPR": 45,
+          "skillPR": 79.2,
+          "specialtyPR": 53.2,
+          "diagnostics": {
+            "berryEnergy": 49974.021533658786,
+            "foodNumMap": {
+              "とくせんリンゴ": 34.259417524292395,
+              "あったかジンジャー": 13.480995157943191
+            },
+            "skillActivationNum": 3.374969741583814
+          }
+        },
+        "80": {
+          "energyPR": 64.8,
+          "berryPR": 45.3,
+          "foodPR": 42,
+          "skillPR": 73.4,
+          "specialtyPR": 45.3,
+          "diagnostics": {
+            "berryEnergy": 65154.54861578381,
+            "foodNumMap": {
+              "とくせんリンゴ": 36.00636803066781,
+              "あったかジンジャー": 14.185705948206532
+            },
+            "skillActivationNum": 3.4672904467023153
+          }
+        }
+      }
+    },
+    {
+      "id": "IND-0047",
+      "name": "ゴース",
+      "targetName": "ゲンガー",
+      "levels": {
+        "30": {
+          "energyPR": 52.5,
+          "berryPR": 60.4,
+          "foodPR": 65,
+          "skillPR": 18.8,
+          "specialtyPR": 65,
+          "diagnostics": {
+            "berryEnergy": 6953.205649590917,
+            "foodNumMap": {
+              "げきからハーブ": 52.370815321548335
+            },
+            "skillActivationNum": 2.1072404118631654
+          }
+        },
+        "50": {
+          "energyPR": 31.3,
+          "berryPR": 51,
+          "foodPR": 54,
+          "skillPR": 15.9,
+          "specialtyPR": 54,
+          "diagnostics": {
+            "berryEnergy": 11508.204384914714,
+            "foodNumMap": {
+              "げきからハーブ": 54.52080433161536
+            },
+            "skillActivationNum": 2.184593700700146
+          }
+        },
+        "60": {
+          "energyPR": 36.4,
+          "berryPR": 50.1,
+          "foodPR": 59,
+          "skillPR": 20.1,
+          "specialtyPR": 59,
+          "diagnostics": {
+            "berryEnergy": 15068.046039695535,
+            "foodNumMap": {
+              "げきからハーブ": 36.26807533299076,
+              "あじわいキノコ": 30.42299339049212
+            },
+            "skillActivationNum": 2.225987892703037
+          }
+        },
+        "70": {
+          "energyPR": 22.6,
+          "berryPR": 42.1,
+          "foodPR": 51,
+          "skillPR": 63.2,
+          "specialtyPR": 51,
+          "diagnostics": {
+            "berryEnergy": 19739.35998155714,
+            "foodNumMap": {
+              "げきからハーブ": 37.32323685055519,
+              "あじわいキノコ": 31.270156360501375
+            },
+            "skillActivationNum": 2.662513175471652
+          }
+        },
+        "80": {
+          "energyPR": 12.7,
+          "berryPR": 35.2,
+          "foodPR": 42,
+          "skillPR": 53.7,
+          "specialtyPR": 42,
+          "diagnostics": {
+            "berryEnergy": 25857.120720264986,
+            "foodNumMap": {
+              "げきからハーブ": 38.3740385116788,
+              "あじわいキノコ": 32.12678142763771
+            },
+            "skillActivationNum": 2.7117766727054304
+          }
+        }
+      }
+    },
+    {
+      "id": "IND-0048",
+      "name": "ディグダ",
+      "targetName": "ダグトリオ",
+      "levels": {
+        "30": {
+          "energyPR": 82.6,
+          "berryPR": 18.1,
+          "foodPR": 94,
+          "skillPR": 33.1,
+          "specialtyPR": 94,
+          "diagnostics": {
+            "berryEnergy": 5386.532992813043,
+            "foodNumMap": {
+              "あんみんトマト": 60.45986665237068
+            },
+            "skillActivationNum": 1.6744001629292689
+          }
+        },
+        "50": {
+          "energyPR": 79,
+          "berryPR": 7.9,
+          "foodPR": 95.6,
+          "skillPR": 22.5,
+          "specialtyPR": 95.6,
+          "diagnostics": {
+            "berryEnergy": 8911.479975005897,
+            "foodNumMap": {
+              "あんみんトマト": 69.92975118894176
+            },
+            "skillActivationNum": 1.7122827035565225
+          }
+        },
+        "60": {
+          "energyPR": 78.4,
+          "berryPR": 9.8,
+          "foodPR": 95.7,
+          "skillPR": 19.7,
+          "specialtyPR": 95.7,
+          "diagnostics": {
+            "berryEnergy": 11846.505048096154,
+            "foodNumMap": {
+              "あんみんトマト": 91.83565225851466
+            },
+            "skillActivationNum": 1.6952981770048883
+          }
+        },
+        "70": {
+          "energyPR": 71.7,
+          "berryPR": 29.1,
+          "foodPR": 95.4,
+          "skillPR": 27.1,
+          "specialtyPR": 95.4,
+          "diagnostics": {
+            "berryEnergy": 16883.860052505275,
+            "foodNumMap": {
+              "あんみんトマト": 99.5096389306569
+            },
+            "skillActivationNum": 1.8214426712785623
+          }
+        },
+        "80": {
+          "energyPR": 49.3,
+          "berryPR": 24.7,
+          "foodPR": 91.3,
+          "skillPR": 71.8,
+          "specialtyPR": 91.3,
+          "diagnostics": {
+            "berryEnergy": 22169.83814160531,
+            "foodNumMap": {
+              "あんみんトマト": 100.81639369843987
+            },
+            "skillActivationNum": 2.212067551007359
+          }
+        }
+      }
+    },
+    {
+      "id": "IND-0049",
+      "name": "ヒノアラシ",
+      "targetName": "バクフーン",
+      "levels": {
+        "30": {
+          "energyPR": 64,
+          "berryPR": 81,
+          "foodPR": 62,
+          "skillPR": 91.1,
+          "specialtyPR": 81,
+          "diagnostics": {
+            "berryEnergy": 18311.439109999297,
+            "foodNumMap": {
+              "あったかジンジャー": 8.234248150374661,
+              "げきからハーブ": 16.468496300749322
+            },
+            "skillActivationNum": 3.4167717571317975
+          }
+        },
+        "50": {
+          "energyPR": 51.4,
+          "berryPR": 71,
+          "foodPR": 55,
+          "skillPR": 85.9,
+          "specialtyPR": 71,
+          "diagnostics": {
+            "berryEnergy": 30761.12834724739,
+            "foodNumMap": {
+              "あったかジンジャー": 8.807250348061636,
+              "げきからハーブ": 17.614500696123272
+            },
+            "skillActivationNum": 3.563926200837836
+          }
+        },
+        "60": {
+          "energyPR": 52.4,
+          "berryPR": 71,
+          "foodPR": 56,
+          "skillPR": 85.6,
+          "specialtyPR": 71,
+          "diagnostics": {
+            "berryEnergy": 40441.269646111796,
+            "foodNumMap": {
+              "あったかジンジャー": 5.79425721549831,
+              "げきからハーブ": 11.58851443099662,
+              "ピュアなオイル": 17.38277164649493
+            },
+            "skillActivationNum": 3.600753978494432
+          }
+        },
+        "70": {
+          "energyPR": 41.2,
+          "berryPR": 65,
+          "foodPR": 46,
+          "skillPR": 77.9,
+          "specialtyPR": 65,
+          "diagnostics": {
+            "berryEnergy": 53574.83876517857,
+            "foodNumMap": {
+              "あったかジンジャー": 5.928828406947432,
+              "げきからハーブ": 11.857656813894865,
+              "ピュアなオイル": 17.786485220842298
+            },
+            "skillActivationNum": 3.6557336804700173
+          }
+        },
+        "80": {
+          "energyPR": 32.4,
+          "berryPR": 51,
+          "foodPR": 67,
+          "skillPR": 69.2,
+          "specialtyPR": 51,
+          "diagnostics": {
+            "berryEnergy": 67442.64951611469,
+            "foodNumMap": {
+              "あったかジンジャー": 7.136544583480317,
+              "げきからハーブ": 14.273089166960634,
+              "ピュアなオイル": 21.409633750440953
+            },
+            "skillActivationNum": 3.712803273577954
+          }
+        }
+      }
+    },
+    {
+      "id": "IND-0050",
+      "name": "ピンプク",
+      "targetName": "ハピナス",
+      "levels": {
+        "30": {
+          "energyPR": 13.4,
+          "berryPR": 23.2,
+          "foodPR": 20,
+          "skillPR": 15,
+          "specialtyPR": 20,
+          "diagnostics": {
+            "berryEnergy": 3095.207506452142,
+            "foodNumMap": {
+              "とくせんエッグ": 34.62761980339174
+            },
+            "skillActivationNum": 1.2126428762976302
+          }
+        },
+        "50": {
+          "energyPR": 26.3,
+          "berryPR": 87,
+          "foodPR": 13,
+          "skillPR": 10,
+          "specialtyPR": 13,
+          "diagnostics": {
+            "berryEnergy": 10614.297737517863,
+            "foodNumMap": {
+              "とくせんエッグ": 36.1685071765156
+            },
+            "skillActivationNum": 1.2640296413970447
+          }
+        },
+        "60": {
+          "energyPR": 24.2,
+          "berryPR": 87,
+          "foodPR": 12,
+          "skillPR": 10,
+          "specialtyPR": 12,
+          "diagnostics": {
+            "berryEnergy": 13902.549232354908,
+            "foodNumMap": {
+              "とくせんエッグ": 24.01837985437229,
+              "ほっこりポテト": 23.401626579111504
+            },
+            "skillActivationNum": 1.2907473011151795
+          }
+        },
+        "70": {
+          "energyPR": 15.2,
+          "berryPR": 82.3,
+          "foodPR": 7,
+          "skillPR": 6.5,
+          "specialtyPR": 7,
+          "diagnostics": {
+            "berryEnergy": 18269.108587818366,
+            "foodNumMap": {
+              "とくせんエッグ": 24.49375879410863,
+              "ほっこりポテト": 23.866892613991396
+            },
+            "skillActivationNum": 1.3219611056182918
+          }
+        },
+        "80": {
+          "energyPR": 19.4,
+          "berryPR": 83.4,
+          "foodPR": 13,
+          "skillPR": 13.1,
+          "specialtyPR": 13,
+          "diagnostics": {
+            "berryEnergy": 25984.417236716825,
+            "foodNumMap": {
+              "とくせんエッグ": 27.527139589443948,
+              "ほっこりポテト": 26.833763406544644
+            },
+            "skillActivationNum": 1.4542549048663505
+          }
+        }
+      }
+    },
+    {
+      "id": "IND-0051",
+      "name": "ナックラー",
+      "targetName": "フライゴン",
+      "levels": {
+        "30": {
+          "energyPR": 22.6,
+          "berryPR": 34,
+          "foodPR": 43,
+          "skillPR": 73,
+          "specialtyPR": 43,
+          "diagnostics": {
+            "berryEnergy": 5620.390667652708,
+            "foodNumMap": {
+              "つやつやアボカド": 11.265926485618792,
+              "げきからハーブ": 33.797779456856375
+            },
+            "skillActivationNum": 2.870056483856815
+          }
+        },
+        "50": {
+          "energyPR": 17.9,
+          "berryPR": 29,
+          "foodPR": 33,
+          "skillPR": 63,
+          "specialtyPR": 33,
+          "diagnostics": {
+            "berryEnergy": 9619.779312611745,
+            "foodNumMap": {
+              "つやつやアボカド": 11.753336818126014,
+              "げきからハーブ": 35.26001045437804
+            },
+            "skillActivationNum": 2.969097385932364
+          }
+        },
+        "60": {
+          "energyPR": 16.5,
+          "berryPR": 29,
+          "foodPR": 30,
+          "skillPR": 63.5,
+          "specialtyPR": 30,
+          "diagnostics": {
+            "berryEnergy": 12677.034390704062,
+            "foodNumMap": {
+              "つやつやアボカド": 7.536834424047781,
+              "げきからハーブ": 58.49354159273487
+            },
+            "skillActivationNum": 2.9829298917697216
+          }
+        },
+        "70": {
+          "energyPR": 17.2,
+          "berryPR": 46,
+          "foodPR": 35,
+          "skillPR": 66.7,
+          "specialtyPR": 35,
+          "diagnostics": {
+            "berryEnergy": 18026.31422829361,
+            "foodNumMap": {
+              "つやつやアボカド": 8.175644627509598,
+              "げきからハーブ": 63.19568343800613
+            },
+            "skillActivationNum": 3.186146252046878
+          }
+        },
+        "80": {
+          "energyPR": 23.5,
+          "berryPR": 32.1,
+          "foodPR": 55.2,
+          "skillPR": 55.6,
+          "specialtyPR": 55.2,
+          "diagnostics": {
+            "berryEnergy": 22936.93106297328,
+            "foodNumMap": {
+              "つやつやアボカド": 9.717819058295195,
+              "げきからハーブ": 75.33851343873386
+            },
+            "skillActivationNum": 3.2134043592037718
+          }
+        }
+      }
+    },
+    {
+      "id": "IND-0052",
+      "name": "トゲピー",
+      "targetName": "トゲキッス",
+      "levels": {
+        "30": {
+          "energyPR": 62.7,
+          "berryPR": 0.6,
+          "foodPR": 95.3,
+          "skillPR": 68,
+          "specialtyPR": 68,
+          "diagnostics": {
+            "berryEnergy": 3318.491431265643,
+            "foodNumMap": {
+              "とくせんエッグ": 6.628060431312559,
+              "あったかジンジャー": 12.704134627118814
+            },
+            "skillActivationNum": 3.857253211971763
+          }
+        },
+        "50": {
+          "energyPR": 40.7,
+          "berryPR": 0.6,
+          "foodPR": 89,
+          "skillPR": 57,
+          "specialtyPR": 57,
+          "diagnostics": {
+            "berryEnergy": 5512.602649094196,
+            "foodNumMap": {
+              "とくせんエッグ": 6.87529612416268,
+              "あったかジンジャー": 13.17401076753609
+            },
+            "skillActivationNum": 4.029123600696078
+          }
+        },
+        "60": {
+          "energyPR": 41.7,
+          "berryPR": 0.6,
+          "foodPR": 90,
+          "skillPR": 57.4,
+          "specialtyPR": 57.4,
+          "diagnostics": {
+            "berryEnergy": 7229.34693963468,
+            "foodNumMap": {
+              "とくせんエッグ": 4.841212584122786,
+              "あったかジンジャー": 26.83937527987457
+            },
+            "skillActivationNum": 4.120863352703358
+          }
+        },
+        "70": {
+          "energyPR": 45.4,
+          "berryPR": 0.7,
+          "foodPR": 84.5,
+          "skillPR": 72.3,
+          "specialtyPR": 72.3,
+          "diagnostics": {
+            "berryEnergy": 9595.409677668726,
+            "foodNumMap": {
+              "とくせんエッグ": 5.077467863024917,
+              "あったかジンジャー": 27.857673591670988
+            },
+            "skillActivationNum": 4.74945935943208
+          }
+        },
+        "80": {
+          "energyPR": 29.3,
+          "berryPR": 0.6,
+          "foodPR": 75.6,
+          "skillPR": 63.5,
+          "specialtyPR": 63.5,
+          "diagnostics": {
+            "berryEnergy": 12602.814159161202,
+            "foodNumMap": {
+              "とくせんエッグ": 5.167707505782622,
+              "あったかジンジャー": 28.328688266922185
+            },
+            "skillActivationNum": 4.8598483152933
+          }
+        }
+      }
+    },
+    {
+      "id": "IND-0054",
+      "name": "ヌイコグマ",
+      "targetName": "キテルグマ",
+      "levels": {
+        "30": {
+          "energyPR": 78.9,
+          "berryPR": 29.3,
+          "foodPR": 24,
+          "skillPR": 22.4,
+          "specialtyPR": 24,
+          "diagnostics": {
+            "berryEnergy": 4735.00905117751,
+            "foodNumMap": {
+              "ワカクサコーン": 13.824957642030562,
+              "マメミート": 41.474872926091685
+            },
+            "skillActivationNum": 1.2896184095852838
+          }
+        },
+        "50": {
+          "energyPR": 71.1,
+          "berryPR": 23.8,
+          "foodPR": 31,
+          "skillPR": 27.9,
+          "specialtyPR": 31,
+          "diagnostics": {
+            "berryEnergy": 7895.998957538342,
+            "foodNumMap": {
+              "ワカクサコーン": 15.05616736428543,
+              "マメミート": 45.16850209285629
+            },
+            "skillActivationNum": 1.3813530107155256
+          }
+        },
+        "60": {
+          "energyPR": 73.9,
+          "berryPR": 22.4,
+          "foodPR": 33,
+          "skillPR": 33.1,
+          "specialtyPR": 33,
+          "diagnostics": {
+            "berryEnergy": 10438.001441052338,
+            "foodNumMap": {
+              "ワカクサコーン": 9.667734072769143,
+              "マメミート": 79.85076396848149
+            },
+            "skillActivationNum": 1.37697852459838
+          }
+        },
+        "70": {
+          "energyPR": 68.1,
+          "berryPR": 41.6,
+          "foodPR": 38,
+          "skillPR": 44.5,
+          "specialtyPR": 38,
+          "diagnostics": {
+            "berryEnergy": 14952.6540823702,
+            "foodNumMap": {
+              "ワカクサコーン": 10.49230968187379,
+              "マメミート": 86.60855249759693
+            },
+            "skillActivationNum": 1.4800856389138257
+          }
+        },
+        "80": {
+          "energyPR": 72.4,
+          "berryPR": 27.1,
+          "foodPR": 57,
+          "skillPR": 28.9,
+          "specialtyPR": 57,
+          "diagnostics": {
+            "berryEnergy": 18798.406793598908,
+            "foodNumMap": {
+              "ワカクサコーン": 12.346669625879136,
+              "マメミート": 101.8101426313154
+            },
+            "skillActivationNum": 1.4832610222656193
+          }
+        }
+      }
+    },
+    {
+      "id": "IND-0055",
+      "name": "ドードー",
+      "targetName": "ドードリオ",
+      "levels": {
+        "30": {
+          "energyPR": 76,
+          "berryPR": 88.8,
+          "foodPR": 17,
+          "skillPR": 6.9,
+          "specialtyPR": 88.8,
+          "diagnostics": {
+            "berryEnergy": 23152.270878996584,
+            "foodNumMap": {
+              "ワカクサ大豆": 5.988046449404947,
+              "リラックスカカオ": 5.988046449404947
+            },
+            "skillActivationNum": 1.7158360091110008
+          }
+        },
+        "50": {
+          "energyPR": 66.4,
+          "berryPR": 83.3,
+          "foodPR": 13,
+          "skillPR": 26.9,
+          "specialtyPR": 83.3,
+          "diagnostics": {
+            "berryEnergy": 36793.382574361975,
+            "foodNumMap": {
+              "ワカクサ大豆": 6.227051993138765,
+              "リラックスカカオ": 6.227051993138765
+            },
+            "skillActivationNum": 1.9393262031115974
+          }
+        },
+        "60": {
+          "energyPR": 65.7,
+          "berryPR": 83.3,
+          "foodPR": 13,
+          "skillPR": 26.8,
+          "specialtyPR": 83.3,
+          "diagnostics": {
+            "berryEnergy": 48258.39036030739,
+            "foodNumMap": {
+              "ワカクサ大豆": 4.115394022756263,
+              "リラックスカカオ": 12.66637265610962
+            },
+            "skillActivationNum": 1.9647440391715083
+          }
+        },
+        "70": {
+          "energyPR": 56.6,
+          "berryPR": 77.9,
+          "foodPR": 9,
+          "skillPR": 72.9,
+          "specialtyPR": 77.9,
+          "diagnostics": {
+            "berryEnergy": 63274.30154226057,
+            "foodNumMap": {
+              "ワカクサ大豆": 4.166787274451474,
+              "リラックスカカオ": 12.832000918089037
+            },
+            "skillActivationNum": 2.3565569575715397
+          }
+        },
+        "80": {
+          "energyPR": 48.5,
+          "berryPR": 71.7,
+          "foodPR": 8,
+          "skillPR": 67.2,
+          "specialtyPR": 71.7,
+          "diagnostics": {
+            "berryEnergy": 82592.01257843988,
+            "foodNumMap": {
+              "ワカクサ大豆": 4.374288723382697,
+              "リラックスカカオ": 13.503660731750955
+            },
+            "skillActivationNum": 2.434046096512
+          }
+        }
+      }
+    },
+    {
+      "id": "IND-0056",
+      "name": "モンメン",
+      "targetName": "エルフーン",
+      "levels": {
+        "30": {
+          "energyPR": 25,
+          "berryPR": 7,
+          "foodPR": 44,
+          "skillPR": 71,
+          "specialtyPR": 44,
+          "diagnostics": {
+            "berryEnergy": 5491.833691507799,
+            "foodNumMap": {
+              "ひとくちナッツ": 51.73010330886159
+            },
+            "skillActivationNum": 2.9950226249224086
+          }
+        },
+        "50": {
+          "energyPR": 12,
+          "berryPR": 7.6,
+          "foodPR": 34,
+          "skillPR": 60.5,
+          "specialtyPR": 34,
+          "diagnostics": {
+            "berryEnergy": 9091.613619450658,
+            "foodNumMap": {
+              "ひとくちナッツ": 53.621707433234796
+            },
+            "skillActivationNum": 3.095025168737629
+          }
+        },
+        "60": {
+          "energyPR": 13.9,
+          "berryPR": 6,
+          "foodPR": 39,
+          "skillPR": 62.4,
+          "specialtyPR": 39,
+          "diagnostics": {
+            "berryEnergy": 11901.922863535947,
+            "foodNumMap": {
+              "ひとくちナッツ": 35.827755305371895,
+              "つやつやアボカド": 25.0440116940397
+            },
+            "skillActivationNum": 3.147615862533284
+          }
+        },
+        "70": {
+          "energyPR": 18.1,
+          "berryPR": 21.2,
+          "foodPR": 49,
+          "skillPR": 67.5,
+          "specialtyPR": 49,
+          "diagnostics": {
+            "berryEnergy": 16823.630697892582,
+            "foodNumMap": {
+              "ひとくちナッツ": 40.01958291625697,
+              "つやつやアボカド": 27.91600317784324
+            },
+            "skillActivationNum": 3.387642441974713
+          }
+        },
+        "80": {
+          "energyPR": 61.5,
+          "berryPR": 31.1,
+          "foodPR": 50,
+          "skillPR": 68.3,
+          "specialtyPR": 50,
+          "diagnostics": {
+            "berryEnergy": 23375.100095969396,
+            "foodNumMap": {
+              "ひとくちナッツ": 43.49197839624896,
+              "つやつやアボカド": 30.398665821601675
+            },
+            "skillActivationNum": 3.5951433525418715
+          }
+        }
+      }
+    },
+    {
+      "id": "IND-0059",
+      "name": "ピィ",
+      "targetName": "ピクシー",
+      "levels": {
+        "30": {
+          "energyPR": 82.7,
+          "berryPR": 82.4,
+          "foodPR": 75,
+          "skillPR": 98.6,
+          "specialtyPR": 82.4,
+          "diagnostics": {
+            "berryEnergy": 11795.39187116132,
+            "foodNumMap": {
+              "とくせんリンゴ": 4.786641667490183,
+              "あまいミツ": 9.374746879168251
+            },
+            "skillActivationNum": 2.952593445410947
+          }
+        },
+        "50": {
+          "energyPR": 67.9,
+          "berryPR": 60.8,
+          "foodPR": 97,
+          "skillPR": 96.8,
+          "specialtyPR": 60.8,
+          "diagnostics": {
+            "berryEnergy": 18133.206740067413,
+            "foodNumMap": {
+              "とくせんリンゴ": 6.881066549907563,
+              "あまいミツ": 13.55637139917928
+            },
+            "skillActivationNum": 3.0600458043279555
+          }
+        },
+        "60": {
+          "energyPR": 68,
+          "berryPR": 60.8,
+          "foodPR": 96.8,
+          "skillPR": 96.8,
+          "specialtyPR": 60.8,
+          "diagnostics": {
+            "berryEnergy": 23751.997599831175,
+            "foodNumMap": {
+              "とくせんリンゴ": 4.618427484668181,
+              "あまいミツ": 9.027313609277622,
+              "ワカクサ大豆": 13.863879022622337
+            },
+            "skillActivationNum": 3.116256123950495
+          }
+        },
+        "70": {
+          "energyPR": 47.7,
+          "berryPR": 51.9,
+          "foodPR": 94,
+          "skillPR": 93.7,
+          "specialtyPR": 51.9,
+          "diagnostics": {
+            "berryEnergy": 31116.806750431027,
+            "foodNumMap": {
+              "とくせんリンゴ": 4.75522632456201,
+              "あまいミツ": 9.297052575484361,
+              "ワカクサ大豆": 14.274433848502015
+            },
+            "skillActivationNum": 3.173642120794911
+          }
+        },
+        "80": {
+          "energyPR": 49,
+          "berryPR": 59.3,
+          "foodPR": 96.3,
+          "skillPR": 95.7,
+          "specialtyPR": 59.3,
+          "diagnostics": {
+            "berryEnergy": 44793.80324331227,
+            "foodNumMap": {
+              "とくせんリンゴ": 5.402829041059292,
+              "あまいミツ": 10.571966418244678,
+              "ワカクサ大豆": 16.218074473490653
+            },
+            "skillActivationNum": 3.475414488381177
+          }
+        }
+      }
+    },
+    {
+      "id": "IND-0060",
+      "name": "ナックラー",
+      "targetName": "フライゴン",
+      "levels": {
+        "30": {
+          "energyPR": 91.4,
+          "berryPR": 26.4,
+          "foodPR": 96.4,
+          "skillPR": 45.8,
+          "specialtyPR": 96.4,
+          "diagnostics": {
+            "berryEnergy": 5502.380807694176,
+            "foodNumMap": {
+              "つやつやアボカド": 16.319918289492698,
+              "げきからハーブ": 48.95975486847809
+            },
+            "skillActivationNum": 2.6220197434672246
+          }
+        },
+        "50": {
+          "energyPR": 82.5,
+          "berryPR": 19,
+          "foodPR": 95.3,
+          "skillPR": 40.8,
+          "specialtyPR": 95.3,
+          "diagnostics": {
+            "berryEnergy": 9326.420823658318,
+            "foodNumMap": {
+              "つやつやアボカド": 17.65842204114635,
+              "げきからハーブ": 52.97526612343904
+            },
+            "skillActivationNum": 2.7559425669685873
+          }
+        },
+        "60": {
+          "energyPR": 80.5,
+          "berryPR": 22.5,
+          "foodPR": 94.3,
+          "skillPR": 38.2,
+          "specialtyPR": 94.3,
+          "diagnostics": {
+            "berryEnergy": 12496.114035315255,
+            "foodNumMap": {
+              "つやつやアボカド": 10.8920156992152,
+              "げきからハーブ": 32.6760470976456,
+              "ワカクサ大豆": 65.3520941952912
+            },
+            "skillActivationNum": 2.7030752905905353
+          }
+        },
+        "70": {
+          "energyPR": 60.3,
+          "berryPR": 19.5,
+          "foodPR": 89.3,
+          "skillPR": 28.9,
+          "specialtyPR": 89.3,
+          "diagnostics": {
+            "berryEnergy": 16388.730710443433,
+            "foodNumMap": {
+              "つやつやアボカド": 11.035968934124202,
+              "げきからハーブ": 33.10790680237261,
+              "ワカクサ大豆": 66.21581360474522
+            },
+            "skillActivationNum": 2.7459130486186907
+          }
+        },
+        "80": {
+          "energyPR": 51.5,
+          "berryPR": 13.3,
+          "foodPR": 90.6,
+          "skillPR": 28.2,
+          "specialtyPR": 90.6,
+          "diagnostics": {
+            "berryEnergy": 21140.95528959692,
+            "foodNumMap": {
+              "つやつやアボカド": 12.100779519587046,
+              "げきからハーブ": 36.302338558761136,
+              "ワカクサ大豆": 72.60467711752227
+            },
+            "skillActivationNum": 2.8768508635591354
+          }
+        }
+      }
+    },
+    {
+      "id": "IND-0061",
+      "name": "イシツブテ",
+      "targetName": "ゴローニャ",
+      "levels": {
+        "30": {
+          "energyPR": 81,
+          "berryPR": 86,
+          "foodPR": 87.8,
+          "skillPR": 48.5,
+          "specialtyPR": 87.8,
+          "diagnostics": {
+            "berryEnergy": 5740.070504101353,
+            "foodNumMap": {
+              "ワカクサ大豆": 21.501761605687832,
+              "ほっこりポテト": 43.003523211375665
+            },
+            "skillActivationNum": 2.9499066935827134
+          }
+        },
+        "50": {
+          "energyPR": 97.5,
+          "berryPR": 62.4,
+          "foodPR": 99.4,
+          "skillPR": 39.4,
+          "specialtyPR": 99.4,
+          "diagnostics": {
+            "berryEnergy": 8446.181890288872,
+            "foodNumMap": {
+              "ワカクサ大豆": 31.182831463548663,
+              "ほっこりポテト": 62.365662927097326
+            },
+            "skillActivationNum": 3.050096642183523
+          }
+        },
+        "60": {
+          "energyPR": 97.6,
+          "berryPR": 65,
+          "foodPR": 99.4,
+          "skillPR": 38.2,
+          "specialtyPR": 99.4,
+          "diagnostics": {
+            "berryEnergy": 11370.83486128995,
+            "foodNumMap": {
+              "ワカクサ大豆": 19.87513492197256,
+              "ほっこりポテト": 102.37146430804624
+            },
+            "skillActivationNum": 3.0480073418966662
+          }
+        },
+        "70": {
+          "energyPR": 91.7,
+          "berryPR": 57.6,
+          "foodPR": 99,
+          "skillPR": 61.6,
+          "specialtyPR": 99,
+          "diagnostics": {
+            "berryEnergy": 14948.291816921956,
+            "foodNumMap": {
+              "ワカクサ大豆": 20.11419034024103,
+              "ほっこりポテト": 103.60691479288604
+            },
+            "skillActivationNum": 3.4780919490817404
+          }
+        },
+        "80": {
+          "energyPR": 85.8,
+          "berryPR": 46.5,
+          "foodPR": 98.9,
+          "skillPR": 55.4,
+          "specialtyPR": 98.9,
+          "diagnostics": {
+            "berryEnergy": 18998.358902270895,
+            "foodNumMap": {
+              "ワカクサ大豆": 21.753185304952442,
+              "ほっこりポテト": 111.99322849174915
+            },
+            "skillActivationNum": 3.598811662127784
+          }
+        }
+      }
+    }
+  ]
+}

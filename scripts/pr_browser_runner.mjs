@@ -13,11 +13,18 @@ await page.goto('http://127.0.0.1:5173/pr-automation.html',{waitUntil:'networkid
 await page.waitForFunction(()=>window.prAutomationReady===true,{timeout:120000});
 
 const results=[];
+console.log('silverSeed OFF (forced in pr_automation_client.js)');
 for(const spec of input.cases){
   console.log('Evaluating',spec.id,spec.name,'->',spec.targetName);
-  const result=await page.evaluate(async spec=>await window.runEvaluate(spec),spec);
-  results.push(result);
-  console.log(JSON.stringify(result));
+  try {
+    const result=await page.evaluate(async spec=>await window.runEvaluate(spec),spec);
+    results.push(result);
+    console.log(JSON.stringify(result));
+  } catch(error) {
+    const failure={id:spec.id,name:spec.name,error:String(error)};
+    results.push(failure);
+    console.error('[spec-error]',JSON.stringify(failure));
+  }
 }
 await browser.close();
 fs.writeFileSync(outputPath,JSON.stringify({generatedAt:new Date().toISOString(),results},null,2));

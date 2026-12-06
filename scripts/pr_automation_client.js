@@ -24,6 +24,11 @@ window.runEvaluate=async function(spec){
   if(!base) throw new Error('Unknown pokemon: '+pokemon.name);
 
   const evaluateConfig=config.clone();
+  // Historical CURRENT PR is defined with silver seeds OFF.
+  // The upstream default is ON for all upgradable subskills; force OFF explicitly.
+  evaluateConfig.tmpEvaluate.silverSeed=Object.fromEntries(
+    Object.keys(evaluateConfig.tmpEvaluate.silverSeed || {}).map(k=>[k,false])
+  );
   evaluateConfig.tmpEvaluate.levelList=levelFlags;
   evaluateConfig.tmpEvaluate.workerNum=1;
   evaluateConfig.workerNum=1;

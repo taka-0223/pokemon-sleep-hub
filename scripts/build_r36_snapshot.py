@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Build a supported public single-revision snapshot from private CURRENT.
 
-Supports audited r36/r37/r41/r42/r44 account updates. Never commit XLSX.
-Usage: python3 scripts/build_r36_snapshot.py /private/CURRENT_r44.xlsx data.js
+Supports audited r36/r37/r41/r42/r44/r47 account updates. Never commit XLSX.
+Usage: python3 scripts/build_r36_snapshot.py /private/CURRENT_r47.xlsx data.js
 """
 from __future__ import annotations
 import hashlib
@@ -27,6 +27,9 @@ REVISION_PROFILES = {
                        "modelVersion": "r36+seed-v1", "seedModelVersion": "seed-v1",
                        "gameDataVersion": "seed-effects-2026-11-01-v1"},
     "2026-12-03-r44": {"schemaVersion": "1.3", "appVersion": "0.25",
+                       "modelVersion": "r36+seed-v1", "seedModelVersion": "seed-v1",
+                       "gameDataVersion": "seed-effects-2026-11-01-v1"},
+    "2026-12-08-r47": {"schemaVersion": "1.3", "appVersion": "0.26",
                        "modelVersion": "r36+seed-v1", "seedModelVersion": "seed-v1",
                        "gameDataVersion": "seed-effects-2026-11-01-v1"},
 }
@@ -60,7 +63,7 @@ def build(workbook: Path, output: Path) -> dict:
     by_species = {s["species_key"]: s for s in species}
     active_ids = {r["individual_id"] for r in inds if boolean_flag(r.get("active"), r["individual_id"] + ".active")}
     inactive_ids = {r["individual_id"] for r in inds} - active_ids
-    if (len(active_ids), len(inactive_ids)) != ((49,12) if revision == "2026-12-03-r44" else ((43,12) if revision == "2026-11-17-r42" else ((45,9) if revision == "2026-11-16-r41" else (35,8)))):
+    if (len(active_ids), len(inactive_ids)) != ((51,12) if revision == "2026-12-08-r47" else ((49,12) if revision == "2026-12-03-r44" else ((43,12) if revision == "2026-11-17-r42" else ((45,9) if revision == "2026-11-16-r41" else (35,8))))):
         raise ValueError("Supported CURRENT active/retired count mismatch")
     for p in data["individuals"]:
         iid = p["id"]
@@ -160,6 +163,27 @@ def build(workbook: Path, output: Path) -> dict:
     data["speciesMaster"] = [{"key": s["species_key"], "name": s.get("display_name"),
         "roleTierCoverage": s.get("role_tier_coverage"),
         "modelReviewDate": s.get("model_review_date")} for s in species]
+    # r47's measured quality PR comes from the audited role-specific Lv30 entries,
+    # not from mixing 120 new simulation rows with 219 historical overall PR values.
+    if revision == "2026-12-08-r47":
+        qa = {str(row[0]): row for row in wb["Q_QualityPR_Audit"].iter_rows(min_row=8, max_row=58, values_only=True)
+              if row[0] and str(row[0]).startswith("IND-")}
+        if len(qa) != 51:
+            raise ValueError("r47 audited PR row count mismatch")
+        for p in data["individuals"]:
+            entry = qa[p["id"]]
+            value = entry[8]
+            matches = [x for x in p["measurements"] if x.get("lv")==30 and
+                       x.get("metric") != "総合PR" and value is not None and x.get("pr")==value]
+            if value is not None and len(matches)!=1:
+                raise ValueError("r47 PR audit measurement provenance " + p["id"])
+            p["primaryPR"] = value
+            p["primaryEvalLv"] = 30 if value is not None else None
+            p["primaryMetric"] = matches[0]["metric"] if matches else p.get("primaryMetric")
+            p["topPercent"] = round(100-value,1) if value is not None else None
+            p["qualityStatus"] = ("unmeasured" if not p.get("quality") else
+                    "provisional" if "暫定" in str(p.get("quality")) or
+                    p.get("currentDecisionStatus")=="provisional" else "assessed")
     meta = data["meta"]
     meta.update(profile)
     meta.update(revision=revision, generatedAt=revision[:10], source=workbook.name,
@@ -169,9 +193,9 @@ def build(workbook: Path, output: Path) -> dict:
                 currentAssignmentsRevision=revision, currentDecisionCount=len(data["individuals"]),
                 cookingPhase6="qualitative-adopted-quantitative-model-gap")
     data["inactiveIndividualIds"] = sorted(inactive_ids)
-    assert len(data["individuals"]) == (49 if revision == "2026-12-03-r44" else (43 if revision == "2026-11-17-r42" else (45 if revision == "2026-11-16-r41" else 35))) and len(data["roles"]) == 33
+    assert len(data["individuals"]) == (51 if revision == "2026-12-08-r47" else (49 if revision == "2026-12-03-r44" else (43 if revision == "2026-11-17-r42" else (45 if revision == "2026-11-16-r41" else 35)))) and len(data["roles"]) == 33
     assert len(data["speciesAssessments"]) == 63 and len(data["coverageMatrix"]) == 47
-    assert sum(p["primaryPR"] is not None for p in data["individuals"]) == (26 if revision in ("2026-11-17-r42","2026-12-03-r44") else (29 if revision == "2026-11-16-r41" else 30))
+    assert sum(p["primaryPR"] is not None for p in data["individuals"]) == (46 if revision == "2026-12-08-r47" else (26 if revision in ("2026-11-17-r42","2026-12-03-r44") else (29 if revision == "2026-11-16-r41" else 30)))
     assert sum(c["domain"] == "食材" and c.get("cookingEvidence") == "P6_R23_PROVISIONAL"
                for c in data["coverageMatrix"]) == 19
     output.write_text("window.APP_DATA=" + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf-8")
@@ -179,6 +203,6 @@ def build(workbook: Path, output: Path) -> dict:
 
 if __name__ == "__main__":
     if len(sys.argv) != 3:
-        raise SystemExit("usage: build_r36_snapshot.py CURRENT_r36_or_r37_or_r41_or_r42_or_r44.xlsx data.js")
+        raise SystemExit("usage: build_r36_snapshot.py CURRENT_r36_or_r37_or_r41_or_r42_or_r44_or_r47.xlsx data.js")
     result = build(Path(sys.argv[1]), Path(sys.argv[2]))
     print(result["meta"]["revision"], len(result["individuals"]), "individuals", len(result["roles"]), "roles")

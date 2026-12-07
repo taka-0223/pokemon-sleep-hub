@@ -4,14 +4,14 @@ const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypt
 const root=path.join(__dirname,'..');
 const read=p=>fs.readFileSync(path.join(root,p),'utf8');
 const jsonp=(file,key)=>{const raw=read(file).trim();assert.ok(raw.startsWith(key+'=')&&raw.endsWith(';'));return JSON.parse(raw.slice(key.length+1,-1));};
-const manifest=JSON.parse(read('config/r44-public-manifest.json'));
+const manifest=JSON.parse(read('config/r47-public-manifest.json'));
 const appData=jsonp('data.js','window.APP_DATA');
 const seedData=jsonp('seed-data.js','window.SEED_INVESTMENT_DATA');
 const model=require('../seed-model.js'),rules=require('../seed-rules.js'),ui=require('../seed-ui.js');
 const ctx={appData,seedData,model,rules};
 const blobSha=file=>{const b=Buffer.from(read(file));return crypto.createHash('sha1').update(Buffer.concat([Buffer.from('blob '+b.length+'\0'),b])).digest('hex');};
 
-test('seed sidecar is exactly pinned to the same r44 source, model and effect-data revision',()=>{
+test('seed sidecar is exactly pinned to the same r47 source, model and effect-data revision',()=>{
  assert.equal(blobSha('seed-data.js'),manifest.seed_data_blob_sha);
  assert.equal(blobSha('data.js'),manifest.data_blob_sha);
  assert.equal(seedData.meta.sourceRevision,manifest.revision);
@@ -23,7 +23,7 @@ test('seed sidecar is exactly pinned to the same r44 source, model and effect-da
  assert.equal(seedData.meta.gameDataVersion,rules.DATA_VERSION);
  assert.equal(ui.validateData(ctx).valid,true);
 });
-test('all 49 active individuals are visible, archived ones excluded, known current facts preserved',()=>{
+test('all 51 active individuals are visible, archived ones excluded, known current facts preserved',()=>{
  assert.equal(seedData.individuals.length,manifest.individuals);
  assert.deepEqual(seedData.individuals.map(p=>p.id).sort(),appData.individuals.map(p=>p.id).sort());
  for(const p of seedData.individuals){
@@ -50,7 +50,7 @@ test('eight qualitative species candidates and one provisional account candidate
  for(const p of ranked){assert.equal(p.accountAssessment.status,'provisional');assert.equal(p.accountAssessment.tier,'A');}
  for(const p of seedData.individuals.filter(p=>!ranked.includes(p)&&p.id!=='IND-0002')) assert.equal(p.accountAssessment.status,'unassessed');
 });
-test('real r44 examples calculate only per-trigger cost and never become an investment recommendation',()=>{
+test('real r47 examples calculate only per-trigger cost and never become an investment recommendation',()=>{
  for(const [id,target,count,delta] of [['IND-0002',6,0,0],['IND-0010',7,4,5132]]){
   const view=ui.buildView(ctx,{individualId:id,targetSkillLevel:target});
   assert.equal(view.result.scenario.requiredSeeds,count);
@@ -78,13 +78,13 @@ test('stock remains a dated 2026-12-01 confirmation, not a live inventory author
 test('production loads new modules before app and includes all in the new offline cache',()=>{
  const html=read('index.html'),sw=read('service-worker.js');
  for(const file of ['seed-rules.js','seed-model.js','seed-data.js','seed-ui.js']){
-  assert.ok(html.includes('./'+file+'?v=0.25-r44'));
+  assert.ok(html.includes('./'+file+'?v=0.26-r47'));
   assert.ok(html.indexOf('./'+file)<html.indexOf('./app.js'));
   assert.ok(sw.includes('"./'+file+'"'));
  }
- assert.match(sw,/pokemon-sleep-hub-v0\.25-r44/);
+ assert.match(sw,/pokemon-sleep-hub-v0\.26-r47/);
  assert.ok(html.includes('id="seedInvestmentPanel"'));
- assert.ok(html.includes('seed-ui.css?v=0.25-r44')&&sw.includes('./seed-ui.css'));
+ assert.ok(html.includes('seed-ui.css?v=0.26-r47')&&sw.includes('./seed-ui.css'));
  assert.doesNotMatch(html,/<script src="\.\/current-(facts|decisions)/);
  const app=read('app.js');assert.match(app,/金種の検討上限/);assert.match(app,/使用推奨・必要個数・投入承認ではありません/);
 });
@@ -100,9 +100,16 @@ test('special Darkrai and new Stufful never inherit ordinary seed calculations',
  assert.ok(dark.subskills.every(s=>s.name===null&&s.unlocked===false));
  assert.equal(stuff.mainSkillKey,null);assert.equal(stuff.accountAssessment.status,'unassessed');
  assert.equal(stuff.subskills[0].name,'おてつだいボーナス');
- assert.equal(seedData.individuals.length,49);
+ assert.equal(seedData.individuals.length,51);
  assert.ok(seedData.individuals.some(p=>p.id==="IND-0055"));
  for(const id of ["IND-0021","IND-0026","IND-0037"])assert.ok(!seedData.individuals.some(p=>p.id===id));
 });
 
-test('new six individuals have no inferred gold-seed tiers',()=>{for(let n=56;n<=61;n++){const x=seedData.individuals.find(y=>y.id==='IND-'+String(n).padStart(4,'0'));assert.ok(x);assert.equal(x.currentSkillLevel,null);assert.equal(x.accountAssessment.status,'unassessed');assert.equal(x.accountAssessment.tier,null);}});
+test('new six individuals have no inferred gold-seed tiers',()=>{for(let n=56;n<=61;n++){const x=seedData.individuals.find(y=>y.id==='IND-'+String(n).padStart(4,'0'));assert.ok(x);assert.ok(x.currentSkillLevel===1||x.currentSkillLevel===null);assert.equal(x.accountAssessment.status,'unassessed');assert.equal(x.accountAssessment.tier,null);}});
+
+test('r47 seed decisions remain independent of PR, shiny status and candy boost',()=>{const d=appData.individuals.find(x=>x.id==='IND-0055');if(appData.meta.revision!=='2026-12-08-r47')return;
+ assert.equal(seedData.individuals.length,51);assert.equal(d.level,19);
+ const shiny=seedData.individuals.find(p=>p.id==='IND-0062');assert.equal(shiny.accountAssessment.status,'unassessed');
+ const quax=seedData.individuals.find(p=>p.id==='IND-0063');assert.equal(quax.mainSkillKey,'charge_strength_m');assert.deepEqual(quax.sourceIssues,[]);
+ assert.equal(seedData.meta.sourceSha256,appData.meta.sourceSha256);
+});

@@ -362,6 +362,12 @@ class SnapshotVersionContractTests(unittest.TestCase):
                           "modelVersion":"r36+seed-v1","seedModelVersion":"seed-v1",
                           "gameDataVersion":"seed-effects-2026-11-01-v1"})
 
+    def test_r47_historical_pr_extension_contract(self):
+        self.assertEqual(revision_profile("2026-12-08-r47"),
+                         {"schemaVersion":"1.3","appVersion":"0.26",
+                          "modelVersion":"r36+seed-v1","seedModelVersion":"seed-v1",
+                          "gameDataVersion":"seed-effects-2026-11-01-v1"})
+
     def test_unknown_revision_cannot_reuse_r36_metadata(self):
         for revision in (None, "2026-10-24-r35", "2026-11-01-r36", "2026-11-02-r38"):
             with self.subTest(revision=revision):

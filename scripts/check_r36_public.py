@@ -22,7 +22,7 @@ def require(ok, label):
 
 def manifest_profile(pinned: dict) -> dict:
     revision = pinned.get("revision")
-    require(revision in ("2026-10-25-r36", "2026-11-01-r37", "2026-11-16-r41", "2026-11-17-r42", "2026-12-03-r44"), "unsupported manifest revision")
+    require(revision in ("2026-10-25-r36", "2026-11-01-r37", "2026-11-16-r41", "2026-11-17-r42", "2026-12-03-r44", "2026-12-08-r47"), "unsupported manifest revision")
     # Only the already-published r36 manifest may omit these historical fields.
     legacy = {"schema_version": "1.2", "app_version": "0.20", "model_version": "r36",
               "decision_date": "2026-10-25"} if revision == "2026-10-25-r36" else {}
@@ -31,12 +31,62 @@ def manifest_profile(pinned: dict) -> dict:
         value = pinned.get(key, legacy.get(key))
         require(isinstance(value, str) and bool(value.strip()), "manifest missing " + key)
         profile[key] = value
-    if revision in ("2026-11-01-r37", "2026-11-16-r41", "2026-11-17-r42", "2026-12-03-r44"):
+    if revision in ("2026-11-01-r37", "2026-11-16-r41", "2026-11-17-r42", "2026-12-03-r44", "2026-12-08-r47"):
         for key in ("seed_model_version", "game_data_version"):
             value = pinned.get(key)
             require(isinstance(value, str) and bool(value.strip()), "manifest missing " + key)
             profile[key] = value
     return profile
+
+def verify_r47(d: dict, pinned: dict, facts: Path) -> dict:
+    """r47 guard: preserve historic PR while accepting 120 new same-method measurements."""
+    individuals=d["individuals"]; roles=d["roles"]; coverage=d["coverageMatrix"]
+    active={x["id"] for x in individuals}
+    inactive=set(d["inactiveIndividualIds"])
+    require(len(individuals)==pinned["individuals"]==51 and len(active)==51, "r47 individuals/duplicates")
+    require(len(inactive)==pinned["inactive"]==12 and not (active&inactive),"r47 inactive mismatch")
+    require(len(roles)==pinned["roles"]==33 and len({x["id"] for x in roles})==33,"r47 roles")
+    require(len(coverage)==pinned["coverage"]==47,"r47 coverage")
+    require(len(d["speciesAssessments"])==pinned["assessments"]==63,"r47 species tier")
+    require(len(d["speciesMaster"])==pinned["species_count"]==113,"r47 species facts")
+    require(d["meta"]["sourceMeasurementCount"]==pinned["source_measurements"]==339,"r47 measurements")
+    require(sum(p["primaryPR"] is not None for p in individuals)==pinned["active_pr"]==46,"r47 primary PR")
+    require(sum(len(p["measurements"]) for p in individuals)==pinned["active_measurement_rows"]==279,"r47 active PR history")
+    require(sum(x["domain"]=="食材" and x.get("phase6FoodClass") and x.get("cookingEvidence")=="P6_R23_PROVISIONAL" for x in coverage)==19,"r47 Phase6")
+    for r in roles:
+        require(r.get("incumbent") in active | {None} and r.get("backup") in active | {None},"r47 archived role occupant")
+        for c in r.get("targetCandidates",[]):
+            require("status" in c and "confidence" in c,"r47 candidate provenance")
+    for c in coverage:
+        for value in (c.get("holder"),c.get("backup")):
+            require(all(i in active for i in re.findall(r"IND-\\d{4}",str(value or ""))),"r47 coverage archived ref")
+    for x in individuals:
+        pr=x.get("primaryPR")
+        if pr is None:
+            require(x.get("topPercent") is None,"r47 unmeasured PR may not be 0")
+        else:
+            require(x.get("primaryEvalLv")==30 and any(m.get("lv")==30 and m.get("metric")==x.get("primaryMetric") and m.get("pr")==pr for m in x.get("measurements",[])),"r47 primary PR provenance "+x["id"])
+        require(x.get("quality") is None or isinstance(x.get("quality"),str),"r47 quality status")
+        require(x.get("currentDecisionStatus") in ("active","provisional","confirmed_keep_shiny","confirmed_keep_provisional"),"r47 decision provenance")
+    by={x["id"]:x for x in individuals}
+    require(by["IND-0055"]["level"]==19 and "帰還" in str(by["IND-0055"].get("investmentWindow","")),"r47 Doduo return")
+    require(by["IND-0062"]["shiny"] is True and "色違い" in by["IND-0062"]["disposition"],"r47 shiny protection")
+    require(by["IND-0063"]["currentSpeciesKey"]=="quaxly" and any(s["key"]=="quaxly" for s in d["speciesMaster"]),"r47 Quaxly species")
+    for iid in ("IND-0042","IND-0053","IND-0058","IND-0062","IND-0063"):
+        require(by[iid]["primaryPR"] is None,"r47 unknown PR "+iid)
+    for key,value in (("doduo_candy",224),("pumpkaboo_candy",64),("houndour_candy",118),("cutiefly_candy",39),("diglett_candy",120),("happiny_candy",69),("universal_candy_s",108),("universal_candy_m",21),("universal_candy_l",0),("dream_shard",890000)):
+        require(d["resources"][key]["value"]==value and d["resources"][key]["observedAt"]=="2026-12-08","r47 resource "+key)
+    require(d["resources"]["main_skill_seed"]["value"]==10 and d["resources"]["main_skill_seed"]["observedAt"]=="2026-12-01","r47 dated main seed")
+    prior=data(facts,"window.APP_CURRENT_FACTS=")
+    historic={x["id"]:x for x in prior["individuals"]}
+    require(set(historic)-active=={"IND-0027","IND-0021","IND-0026","IND-0037"},"r47 historic retirement mismatch")
+    for iid,old in historic.items():
+        if iid not in active:continue
+        current=by[iid]
+        a=Counter((m["lv"],m["metric"],m["pr"]) for m in old["measurements"])
+        b=Counter((m["lv"],m["metric"],m["pr"]) for m in current["measurements"])
+        require(not (a-b),"r47 historical measurements changed "+iid)
+    return {"status":"PASS","revision":d["meta"]["revision"],"counts":{"individuals":51,"primary_pr":46,"roles":33,"coverage":47,"species_tiers":63,"history_rows":279}}
 
 def verify(candidate: Path, manifest: Path, facts: Path):
     pinned=json.loads(manifest.read_text(encoding="utf-8"))
@@ -58,6 +108,8 @@ def verify(candidate: Path, manifest: Path, facts: Path):
             "mixed current revisions")
     i=d["individuals"]; r=d["roles"]; c=d["coverageMatrix"]; a=d["speciesAssessments"]
     inactive=set(d["inactiveIndividualIds"]); ids=[x["id"] for x in i]
+    if m["revision"]=="2026-12-08-r47":
+        return verify_r47(d, pinned, facts)
     expected_live=49 if m["revision"]=="2026-12-03-r44" else (43 if m["revision"]=="2026-11-17-r42" else (45 if m["revision"]=="2026-11-16-r41" else 35))
     expected_inactive=12 if m["revision"] in ("2026-11-17-r42","2026-12-03-r44") else (9 if m["revision"]=="2026-11-16-r41" else 8)
     expected_pr=26 if m["revision"] in ("2026-11-17-r42","2026-12-03-r44") else (29 if m["revision"]=="2026-11-16-r41" else 30)

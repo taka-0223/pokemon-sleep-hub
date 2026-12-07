@@ -2,16 +2,16 @@
 
 個人のポケモンスリープアカウントを「何を持っていて、何が強く、どの役割が埋まっていて、どこを厳選中か」で俯瞰する読み取り専用PWAです。
 
-## Architecture — CURRENT r44 / seed-v1
+## Architecture — CURRENT r47 / seed-v1
 
-CURRENT r44（非公開SSOT、`2026-12-03-r44`）から`data.js`と`seed-data.js`を生成します。両方のsource revision / SHA-256が同一でなければ金種評価は表示しません。手持ちの事実・PR・既存方針・33 RoleSlot・47 Coverage・料理Phase 6の記録はr36から保持し、金種専用の三層モデルを追加しました。
+CURRENT r47（非公開SSOT、`2026-12-08-r47`）から`data.js`と`seed-data.js`を生成します。両方のsource revision / SHA-256が同一でなければ金種評価は表示しません。手持ちの事実・PR・既存方針・33 RoleSlot・47 Coverage・料理Phase 6の記録はr36から保持し、金種専用の三層モデルを追加しました。
 
 生成手順：
 
 ```bash
 python3 scripts/build_r36_snapshot.py /private/pokemon_sleep_decision_system_CURRENT_r42.xlsx data.js
 python3 scripts/build_seed_data.py /private/pokemon_sleep_decision_system_CURRENT_r42.xlsx seed-data.js
-python3 scripts/check_r36_public.py --candidate data.js --manifest config/r44-public-manifest.json --facts current-facts.js
+python3 scripts/check_r36_public.py --candidate data.js --manifest config/r47-public-manifest.json --facts current-facts.js
 node --test tests/seed-model.test.cjs tests/seed-ui.test.cjs tests/seed-public.test.cjs
 ```
 
@@ -25,7 +25,7 @@ node --test tests/seed-model.test.cjs tests/seed-ui.test.cjs tests/seed-public.t
 
 `seed-rules.js`は4スキルの資料に基づく効果表です。特殊・複合スキルは代用しません。`gameDataVersion`は収録した効果データの独自revisionで、公式ゲームの版番号ではありません。今使う案から将来の進化・サブスキルLvを先引きせず、概数在庫は確定残数にしません。旧`S_Scenarios`は当時の提案のまま保持し、自動推薦しません。詳しくは[データ契約](docs/SEED_MODEL_DATA_CONTRACT.md)を参照。
 
-## UI v0.25
+## UI v0.26
 
 - 現状: アカウントKPI、役割充足、主な手持ち
 - 手持ち: 高密度一覧、検索・品質・役割フィルタ。詳細ではサブスキルを公式アプリ準拠の金/青/白枠で表示
@@ -54,4 +54,8 @@ PRとmainへのpushでGitHub ActionsがJS/Python・データ契約を検証し�
 
 ## 2026-12-03 r44 cross-chat audit
 
-現役49体、非アクティブ12体、種族マスター112件、種族役割評価63件、RoleSlot33枠、Coverage47件、PRログ219件。新規6体は正式PR・種族Tier未算出。ドードーは11/23おひるね島預け入れ済みだが帰還未確認。11/24の系統アメ、12/01の資源確認値を履歴化。ポケサブレ15個交換案は実行未確認、ミズゴロウ2匹目も同定待ち。非公開CURRENT.xlsxをGitHubへアップロードしない。
+現役51体、非アクティブ12体、種族マスター112件、種族役割評価63件、RoleSlot33枠、Coverage47件、PRログ219件。新規6体は正式PR・種族Tier未算出。ドードーは11/23おひるね島預け入れ済みだが帰還未確認。11/24の系統アメ、12/01の資源確認値を履歴化。ポケサブレ15個交換案は実行未確認、ミズゴロウ2匹目も同定待ち。非公開CURRENT.xlsxをGitHubへアップロードしない。
+
+## CURRENT r47 cross-chat synchronization (2026-12-08)
+
+非公開SSOTは17シートで63登録・51現役・12アーカイブ。測定PR339件（旧219＋再測定120）、現役PR測定46体・PR未測定5体。種族マスター113、RoleSlot33、Coverage47、Species Role Tier63、金種seed-v1 8Tierを維持。Lv30役割PRの基準と旧総合PRの条件差に注意して数値を横断比較しない。12/06ドードーIND-0055はLv19おひるね島帰還確定、12/08系統アメ6種・万能アメ・ゆめのかけらを同期。ミニアメブーストのアメ消費、Lv25到達、進化は実行未確認。色違いIND-0062は永久保護、クワッスIND-0063は暫定キープ・食材実需未評価。ACCOUNT履歴のACC-0027/0028重複は既存債務として保留。CURRENT Excelの原本はGitHubへコミットしない。

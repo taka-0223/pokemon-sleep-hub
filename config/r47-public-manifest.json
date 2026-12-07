@@ -7,7 +7,7 @@
   "game_data_version": "seed-effects-2026-11-01-v1",
   "decision_date": "2026-10-25",
   "source_sha256": "8c645e170ad0176c0ad742fd7012345abb673be58d7712b20c4164c800d67d99",
-  "data_blob_sha": "e35bf77badb65298ca5d26ce5cc27504bd037d00",
+  "data_blob_sha": "c80e76a578de87eb6f002afb133e3fdfcaf51869",
   "seed_data_blob_sha": "e67cf7084568775976dbc90f4f9e9570f7715b93",
   "individuals": 51,
   "active_pr": 46,
